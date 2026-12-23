@@ -323,7 +323,7 @@ h1 .hl{color:var(--acc);text-shadow:0 0 12px var(--glow);display:inline-block}
         <li class="focal"><span class="n">关卡 4</span><span class="v">交付</span><a class="name" href="#router">design-router</a><p>按交付物派给唯一承接者，下辖 10 个子 Skill</p></li>
       </ol>
       <p class="railnote">按任务取用，不必串联。高亮项是下文展开最多的一个。</p>
-      <p class="method"><b>怎么对比的：</b>下面每个「用 / 不用」都是真跑出来的。同一个任务，让两个独立的子 Agent 各完成一次最终交付：不用的那个不读任何 Skill，用的那个完整读完 Skill 并照做。对比的是最终交付，不是某一步。每组只跑 1 次，耗时和调用次数仅作参考。周会案例里的「用户」也是子 Agent，按我事先写好的设定回答。设计案例用的是周会案例的成品内容。</p>
+      <p class="method"><b>怎么对比的：</b>下面每个「用 / 不用」都是真跑出来的。同一个任务，让两个独立的子 Agent 各完成一次最终交付：不用的那个不读任何 Skill，用的那个完整读完 Skill 并照做。对比的是最终交付，不是某一步。每组只跑 1 次，耗时和调用次数仅作参考。午餐秒杀案例里的「用户」也是子 Agent，按我事先写好的设定回答。设计案例用的是另一组「团队周会议程模板」的成品内容。</p>
     </header>
 
     <!-- 1 grilling -->
@@ -346,32 +346,32 @@ h1 .hl{color:var(--acc);text-shadow:0 0 12px var(--glow);display:inline-block}
       <figure class="case">
         <figcaption class="case-top">
           <span class="cap">同一句话</span>
-          <span class="q">「帮我做一个团队周会的议程模板」</span>
+          <span class="q">「帮我把午餐秒杀做成一套 C 端全链路方案，先给我页面结构和需求清单。」</span>
           <span class="tag">真实跑出来的 · 用户由子 Agent 按事先写好的设定扮演</span>
         </figcaption>
         <div class="panels">
           <div class="panel bad">
             <p class="ph"><svg aria-hidden="true"><use href="#i-x"/></svg>不用 Skill，直接做</p>
-            <p class="said">自己先假设：6 到 10 人，周会 45 分钟，每周一次。</p>
+            <p class="said">自己先假设：每天 1~2 个档位、库存进度可见、秒杀价不与券叠加、推送加日历提醒。</p>
             <ul>
-              <li>0 次提问，直接交付一份通用模板：6 个环节共 45 分钟，含指标快照、风险阻塞、下周优先级。</li>
-              <li>另带会议记录区、决策清单、行动项表、停车场和 4 条使用规则，共 5 张表。</li>
+              <li>0 次提问，直接给 9 个页面/模块：首页楼层、站外触达、会场、订阅、商品详情、售罄弹层、购物车、提单、订单履约，另留商家端接口。</li>
+              <li>7 组需求。交付形式写成「PRD + 3~4 张低保真示意图」，并明确把高保真原型排除在本轮之外。</li>
             </ul>
           </div>
           <div class="panel good">
             <p class="ph"><svg aria-hidden="true"><use href="#i-ok"/></svg>用了 grilling</p>
-            <p class="said">2 轮共 10 个问题，1 次理解总结，用户纠正 1 处，然后交付。</p>
+            <p class="said">4 轮共 15 个问题，5 处被当场纠正，然后交付。</p>
             <ul>
-              <li>成品：30 分钟 4 个环节（开场 3 + 拍板 15 + 卡点 8 + 收尾 4），议程表 + 议题表共 2 张表，6 条规则。</li>
-              <li>理解总结里，Agent 自己补了一条「卡点只登记、会上不讨论」，被用户当场纠正，成品据此重排了时间。</li>
+              <li>成品：5 个模块（首页楼层、会场、购物车、提单、站外提醒）、12 条需求（P0 8 条 / P1 4 条）。</li>
+              <li>交付形式：Cooper PRD + 需求全集 + 5 屏可点击原型 + 1 张链路图 + 3 张表。被纠正的 5 处是：首页不准加顶部资源位、按钮不准用金黄、预告位不许改造成订阅入口、两类弹窗按合计每天 1 次、没依据的「GMV +8~12%」删掉。</li>
             </ul>
           </div>
         </div>
       </figure>
-      <h3>对照用户的真实情况，逐项核对</h3>
-      <ul class="chk"><li class="head" aria-hidden="true"><span>核对项</span><span>不用 Skill</span><span>用了 Skill</span></li><li><span class="k">会议时长 30 分钟</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 写成 45 分钟</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 30 分钟</span></li><li><span class="k">固定每周一 10:00</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 只有日期时间占位</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 写在页头</span></li><li><span class="k">进展会前写共享表，会上不念</span><span class="a"><i class="lbl">不用</i><b class="m ok">✓</b> 同向：会前在共享文档更新</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 页头放共享表链接</span></li><li><span class="k">会上只谈要拍板的和被卡住的</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 多了指标快照、下周优先级两个环节</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 议程只有拍板和卡点</span></li><li><span class="k">议题表有「需要的决定」「负责人」「截止日期」</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 没有「需要的决定」栏</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 三栏齐全</span></li><li><span class="k">会后 10 分钟内回写结论</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 写的是「当天内」</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 10 分钟内，主持人回写</span></li><li><span class="k">拍板议题最多 3 件</span><span class="a"><i class="lbl">不用</i><b class="m un">≈</b> 写的是「最多 2 到 3 个」</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 最多 3 件</span></li><li><span class="k">一页文档，带表格，无破冰无打分</span><span class="a"><i class="lbl">不用</i><b class="m un">≈</b> 没有破冰和打分，但有 5 张表</span><span class="b"><i class="lbl">用</i><b class="m un">≈</b> 没有破冰和打分，但成品有 2 张表（议程表 + 议题表），用户说的是一张</span></li></ul>
-      <p class="cost"><b>代价：</b>不用 0 次提问；用要多回答 3 次（2 轮问题 + 1 次确认），其中不少题用户直接回「没特别要求，你定」。核对依据是我事先写好的用户设定，不用 Skill 的那份没有机会问到，所以这里比的是「问一轮」的价值，不是写作水平。</p>
-      <p class="take"><b>差别：</b>不用的版本是份合格的通用模板，但 8 项里 1 项吻合、2 项接近、5 项对不上，要用户自己改。用的版本 7 项吻合、1 项接近，还抓到一处 Agent 自作主张的假设。</p>
+      <h3>对照一期已定的范围，逐项核对</h3>
+      <ul class="chk"><li class="head" aria-hidden="true"><span>核对项</span><span>不用 Skill</span><span>用了 Skill</span></li><li><span class="k">页面清单就是一期那五处</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 9 个模块，多出详情页、售罄弹层、订单履约、商家端</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 5 个模块，与五处一一对上</span></li><li><span class="k">只改首页秒杀楼层，不重构首页</span><span class="a"><i class="lbl">不用</i><b class="m ok">✓</b> 只加楼层，不动原结构</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 先提「加顶部资源位」被纠正，定稿不加</span></li><li><span class="k">站外通知进不进本期</span><span class="a"><i class="lbl">不用</i><b class="m ok">✓</b> 推送 + 日历提醒都在</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 开抢前 15 分钟推送 + iOS 日历样式</span></li><li><span class="k">交付物能直接拿去评审</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> PRD 加 3~4 张低保真图，可点原型被排除</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 5 屏可点原型 + 需求全集</span></li><li><span class="k">优先级能直接拆给研发</span><span class="a"><i class="lbl">不用</i><b class="m un">≈</b> 有 P0/P1/P2，但按「流程走通」切，范围没收</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> P0 8 条 / P1 4 条，挂在模块上</span></li><li><span class="k">行动点用线上橙、图标全链路统一</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 只写了「统一品牌色」，没有行动点规则</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 先提金黄被纠正，定稿行动点线上橙</span></li><li><span class="k">活动预告已下线，不能借壳</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 完全没处理</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 先提「改造成订阅入口」被纠正，定稿直接移除</span></li><li><span class="k">指标验收只写口径不写涨幅</span><span class="a"><i class="lbl">不用</i><b class="m no">✗</b> 只有埋点，没有验收口径</span><span class="b"><i class="lbl">用</i><b class="m ok">✓</b> 先给「+8~12%」被拒，定稿只留口径和护栏</span></li></ul>
+      <p class="cost"><b>代价：</b>不用 0 次提问；用要多回答 4 轮 15 个问题，其中 5 个是答错再改。核对只算最终交付物：两个子 Agent 都看得到同一份项目记忆，「首页只改本楼层」这类约束可能是记忆里就有、不是问出来的，所以这里比的是「分歧有没有在开工前暴露」，不是猜题能力。</p>
+      <p class="take"><b>差别：</b>不用的版本单看是完整的，但范围自己扩到 9 个模块，交付退成低保真图，行动点色和预告下线两件已定的事都没落地，评审前要用户自己删。用的版本 8 项全中，但其中 4 项是先答错、被纠正后才对——它的价值不是一次猜对，是把分歧在开工前逼出来。</p>
     </section>
 
     <!-- 2 web-search-routing -->
@@ -545,7 +545,7 @@ h1 .hl{color:var(--acc);text-shadow:0 0 12px var(--glow);display:inline-block}
         <figcaption class="case-top">
           <span class="cap">同一句话</span>
           <span class="q">「把这份周会议程模板做成一个信息型 HTML 页面，团队内部阅读、分享用，内容原样使用」</span>
-          <span class="tag">真实跑出来的 · 2026-12-22 各跑一次 · 内容是上面周会案例的成品</span>
+          <span class="tag">真实跑出来的 · 2026-12-22 各跑一次 · 内容是另一组团队周会议程模板的成品</span>
         </figcaption>
         <div class="panels">
           <div class="panel bad">
@@ -587,7 +587,7 @@ h1 .hl{color:var(--acc);text-shadow:0 0 12px var(--glow);display:inline-block}
       <footer class="foot">
         <p><b>依据：</b>本地 SKILL.md 正文（web-search-routing v4.0.0、design-router v1.3.1、product-shopping、grilling），以及本次对话记录。</p>
         <p><b>GitHub 链接：</b>三个自有 Skill 的仓库已逐个核对可访问，其中 web-search-routing 和 product-shopping 与本地 SKILL.md 完全一致。grilling 指向上游 mattpocock/skills，本地版本与上游有少量措辞差异，以上游为准。</p>
-        <p><b>案例口径：</b>搜索、购物、周会三组对比都是真实跑出来的，不是推演。各组的核对项里，我另外复核过的有：京东商品页价格（重抓 3 次，2 次读到 59.50，1 次被页面遮蔽）和店名、园区营业时间（打开了黑龙江日报原文）、设计组两份页面的关键短语、对比度和手机宽度溢出（用同一段脚本量的）。其余事实以各 Agent 的过程记录为准，没复核到的在正文里标了「未核实」。</p>
+        <p><b>案例口径：</b>四组对比都是真实跑出来的，不是推演：grilling 用午餐秒杀全链路需求，搜索、购物各一组，设计用的是周会议程模板。各组的核对项里，我另外复核过的有：京东商品页价格（重抓 3 次，2 次读到 59.50，1 次被页面遮蔽）和店名、园区营业时间（打开了黑龙江日报原文）、设计组两份页面的关键短语、对比度和手机宽度溢出（用同一段脚本量的）。其余事实以各 Agent 的过程记录为准，没复核到的在正文里标了「未核实」。</p>
         <p><b>没有图表：</b>每组只跑 1 次，耗时和调用次数不足以画图或打分，所以只列数字和逐项核对。</p>
       </footer>
     </section>
